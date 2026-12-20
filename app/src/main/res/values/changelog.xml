@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+        Changelog Version Color Coding Rules:
+        1. Dev / Nightly : Crimson #DC143C    (Experimental builds, potentially unstable)
+        2. Alpha         : Orange     (Early testing phase, features may be incomplete)
+        3. Beta          : DodgerBlue (More stable testing phase, nearing feature completion)
+        4. RC            : Purple     (Release Candidate, polish and bug fixing phase)
+        5. Release       : Green      (Stable public release)
+    -->
+
+<resources>
+    <!--Changelog-->
+    <string-array name="changelog" translatable="false">
+        <item>@string/changelog_1_8_0</item>
+        <item>@string/changelog_1_7_9</item>
+        <item>@string/changelog_1_7_8</item>
+        <item>@string/changelog_1_7_7</item>
+        <item>@string/changelog_1_7_5</item>
+        <item>@string/changelog_1_7_4</item>
+        <item>@string/changelog_1_7_3</item>
+        <item>@string/changelog_1_7_2</item>
+        <item>@string/changelog_1_7_1</item>
+        <item>@string/changelog_1_7_0</item>
+        <item>@string/changelog_1_6_11</item>
+        <item>@string/changelog_1_6_10</item>
+        <item>@string/changelog_1_6_5</item>
+        <item>@string/changelog_1_6_3_beta</item>
+        <item>@string/changelog_1_6_2_beta</item>
+        <item>@string/changelog_1_6_1_beta</item>
+        <item>@string/changelog_1_6_0_beta</item>
+        <item>@string/changelog_1_5_10_beta</item>
+        <item>@string/changelog_158_beta</item>
+        <item>@string/changelog_156_beta</item>
+        <item>@string/changelog_155_beta</item>
+        <item>@string/changelog_154_beta</item>
+        <item>@string/changelog_153_beta</item>
+        <item>@string/changelog_152_beta</item>
+        <item>@string/changelog_151_beta</item>
+        <item>@string/changelog_150_beta</item>
+        <item>@string/changelog_141_beta</item>
+        <item>@string/changelog_140_beta</item>
+        <item>@string/changelog_132_beta</item>
+        <item>@string/changelog_131_beta</item>
+        <item>@string/changelog_124_beta</item>
+        <item>@string/changelog_123_beta</item>
+        <item>@string/changelog_122_beta</item>
+        <item>@string/changelog_121_beta</item>
+        <item>@string/changelog_110_beta</item>
+        <item>@string/changelog_104_beta</item>
+        <item>@string/changelog_103_beta</item>
+        <item>@string/changelog_102_beta</item>
+        <item>@string/changelog_101_beta</item>
+    </string-array>
+
+    <!--Points to the changelog of current version.-->
+    <string name="release_notes" translatable="false">@string/changelog_1_9_0</string>
+
+    <!--v1.8.0-->
+    <string name="changelog_1_9_0" translatable="false">
+        <b>What’s New <font color='green'>(v1.9.0)</font></b>
+        <font color='grey'>
+            \n • View the Privacy Policy right inside the app without opening a browser.
+            \n • Added a soft ambient accent glow effect across app screens.
+            \n • Refined translucent surfaces and screen backgrounds for a cleaner look.
+            \n • Fixed folder browsing so opening a folder no longer shows files from its subfolders.
+        </font>
+    </string>
+
+    <!--v1.8.0-->
+    <string name="changelog_1_8_0" translatable="false">
+        <b>What’s New <font color='green'>(v1.8.0)</font></b>
+        <font color='grey'>
+            \n • Improved Play Store compatibility checks.
+            \n • New and improved widget preview experience.
+            \n • Added dedicated Widgets settings section.
+            \n • Cleaner widget controls and purchase flow fixes.
+            \n • General bug fixes and improvements.
+        </font>
+    </string>
+
+    <!--v1.7.9-->
+    <string name="changelog_1_7_9" translatable="false">
+        <b>What’s New <font color='green'>(v1.7.9)</font></b>
+        <font color='grey'>
+            \n <b>Subtitle Customization</b>: Added text size scaling controls in settings to easily adjust subtitle font size for better readability.
+            \n <b>Subtitle Auto-Selection</b>: Disabled automatic subtitle playback on player startup so videos start without unwanted captions.
+            \n <b>Track Selection</b>: Fixed an issue where selecting between audio or subtitle tracks with identical names caused selection conflicts.
+            \n <b>Player Layout</b>: Fixed an issue where content did not occupy full screen when the playback queue was hidden.
+            \n <b>Equalizer Stability</b>: Resolved potential crashes during audio equalizer initialization.
+            \n <b>Feature Downloads</b>: Fixed an issue where download prompts for optional features were not displayed when product details were unavailable.
+        </font>
+    </string>
+
+    <!--v1.7.8-->
+    <string name="changelog_1_7_8" translatable="false">
+        <b>What’s New <font color='green'>(v1.7.8)</font></b>
+        <font color='grey'>
+            \n <b>Subtitles</b>: Added text size styling support for subtitles to improve readability.
+            \n <b>Player Layout</b>: Fixed an issue where content did not occupy full screen when the playback queue was hidden.
+            \n <b>Equalizer Stability</b>: Resolved potential crashes during audio equalizer initialization.
+            \n <b>Feature Downloads</b>: Fixed an issue where download prompts for optional features were not displayed when product details were unavailable.
+        </font>
+    </string>
+
+
+    <!--v1.7.7-->
+    <string name="changelog_1_7_7" translatable="false">
+        <b>What’s New <font color='green'>(v1.7.7)</font></b>
+        <font color='grey'>
+            \n🌟 <b>Crash</b>: Fixed an issue cause crash when elevation is unspecified
+            \n🌟 <b>Feature Downloads</b>: Fixed an issue where download prompts for optional features were not displayed when product details were unavailable.
+            \n🌟 <b>General Improvements</b>: Performance optimizations and bug fixes.
+        </font>
+    </string>
+
+    <!--v1.7.5-->
+    <string name="changelog_1_7_5" translatable="false">
+        <b>What’s New <font color='green'>(v1.7.5)</font></b>
+        <font color='grey'>
+            \n🌟 <b>Feature Downloads</b>: Fixed an issue where download prompts for optional features were not displayed when product details were unavailable.
+            \n🌟 <b>General Improvements</b>: Performance optimizations and bug fixes.
+        </font>
+    </string>
+
+    <!--1.7.4-->
+    <string name="changelog_1_7_4" translatable="false">
+    <b>What’s New <font color='green'>(v1.7.4)\n</font></b>
+      <font color='grey'>
+        \n Upgraded Kotlin (v2.4.21) and core Toolkit dependencies to the latest dev versions.
+        \n Refactored EdgeInsets package imports and UI delegate parameter naming across media screens.
+        \n General maintenance and build configuration cleanup.
+    </font>
+    </string>
+
+    <!--1.7.3-->
+    <string name="changelog_1_7_3" translatable="false">
+    <b>What’s New <font color='green'>(v1.7.3)\n</font></b>
+    <font color='grey'>
+        \n Updated core dependencies to the latest stable versions for improved performance and compatibility.
+        \n Added a new Gold section to release_workflow.yml for enhanced release management.
+    </font>
+    </string>
+
+    <!--1.7.2-->
+    <string name="changelog_1_7_2" translatable="false">
+    <b>What’s New <font color='green'>(v1.7.2)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Architectural Refactoring:</b>
+        \n    • Centralized application configuration via the new <b>Res.config</b> alias, streamlining access across ViewModels and UI components.
+        \n    • Migrated all settings keys, intents, and font references to a unified <b>Res</b> utility object.
+        \n✓ <b>UI &amp; Resource Management:</b>
+        \n    • Standardized spacing and layout arrangements using <b>Res.space</b> and <b>Res.layout</b>.
+        \n    • Modernized shape naming conventions (e.g., <b>section_top</b>, <b>section_bottom</b>) for better clarity.
+        \n    • Cleaned up legacy <b>ContentPadding</b> utilities and redundant code across all screens.
+        \n✓ <b>System &amp; Infrastructure:</b>
+        \n    • Upgraded <b>Gradle</b> to v9.7.1 and <b>AGP</b> to v9.4.0.
+        \n    • Updated core dependencies: <b>Toolkit</b> (v3.10.0-dev), <b>Coil</b> (v3.6.2), <b>Glance</b> (v1.2.0), and <b>Nav3</b> (v1.1.7).
+        \n    • Refined <b>SystemFacade</b> and <b>PlayerGestureHandler</b> for improved configuration handling.
+        \n✓ <b>Maintenance:</b>
+        \n    • Bumped internal version code to 42.
+        \n    • Removed unused imports, redundant semicolons, and legacy self-references.
+        \n    • Simplified <b>MediaProvider</b> constant handling in data models.
+    </font>
+    </string>
+
+    <!--1.7.1-->
+    <string name="changelog_1_7_1" translatable="false">
+    <b>What’s New <font color='green'>(v1.7.1)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Visual Design &amp; Shapes:</b>
+        \n    • Introduced <b>CrtScreenShape</b> for a retro bulging screen effect on video thumbnails.
+        \n    • Added <b>SuperellipseShape</b> (squircle) for modern, smoother UI containers.
+        \n    • Modernized <b>Playlist</b> items with a square aspect ratio and <b>GhostShape</b> artwork decorators.
+        \n    • Updated <b>Audio</b> items with <b>SunnyShape</b> artwork and increased thumbnail size to 64dp.
+        \n✓ <b>UI Refinements:</b>
+        \n    • Completely redesigned <b>Folder</b> items with a consistent surface-based look and file metadata chips.
+        \n    • Implemented positional shape logic for list items (dynamic rounded corners for top/middle/bottom items).
+        \n    • Improved <b>FloatingMenu</b> visibility with accent-colored surfaces.
+        \n    • Updated track count icons to a numbered list format across Albums and Artists.
+        \n✓ <b>Infrastructure:</b>
+        \n    • Centralized <b>InfoChip</b> component for consistent metadata display (size, resolution, counts).
+        \n    • Bumped <b>Toolkit</b> dependency to v3.9.0-dev.
+        \n    • Cleaned up unused legacy styling constants and imports.
+        \n✓
+    </font>
+    </string>
+
+    <!--1.7.0-->
+    <string name="changelog_1_7_0" translatable="false">
+    <b>What’s New <font color='green'>(v1.7.0)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Visual Design:</b>
+        \n    • Switched the app font to <b>Geom</b> for a modern and clean look.
+        \n    • Redesigned <b>Albums</b>, <b>Artists</b>, and <b>Newly Added</b> sections with a consistent, Material 3-aligned design.
+        \n    • Introduced stylized "Compact Disk" shapes for album artwork and updated surface effects.
+        \n    • Added <b>InfoChips</b> to neatly display track counts and years with intuitive icons.
+        \n✓ <b>User Interface:</b>
+        \n    • Improved list layouts with dynamic rounded corners based on item position (top, middle, bottom).
+        \n    • Refined <b>Shortcuts</b> with a larger, more accessible layout.
+        \n    • Standardized <b>Genre</b> items for better interaction and visual consistency.
+        \n    • Optimized system bar color management for smoother transitions.
+        \n✓ <b>Performance &amp; Infrastructure:</b>
+        \n    • Optimized media fetching for the "Newly Added" section to make it faster.
+        \n    • Updated core components to utilize the latest <b>Jetpack Compose</b> and <b>Navigation</b> libraries.
+        \n    • Added a new music note icon and refined various shape containers across the app.
+        \n✓ <b>Maintenance:</b>
+        \n    • Updated Firebase and advertising dependencies for better stability.
+    </font>
+    </string>
+
+    <!--1.6.11-->
+    <string name="changelog_1_6_11" translatable="false">
+    <b>What’s New <font color='green'>(v1.6.11)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>UI &amp; Layout:</b>
+        \n    • Improved queue accessibility by ensuring the list occupies all available screen space.
+        \n    • Refactored artwork styling in the Recents section using a unified decorator for consistent borders and elevation.
+        \n✓ <b>Build &amp; Infrastructure:</b>
+        \n    • Optimized CI/CD release workflow with flavor-specific build tasks (Standard, Community, Plus, Gold).
+        \n    • Refined build packaging to preserve JNI debug symbols for native library troubleshooting.
+        \n    • Cleaned up artifact distribution and consolidated build tool detection.
+        \n✓ <b>Internal:</b>
+        \n    • Updated Toolkit to v3.8.2-dev.
+    </font>
+    </string>
+
+    <!--1.6.10-->
+    <string name="changelog_1_6_10" translatable="false">
+    <b>What’s New <font color='green'>(v1.6.10)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>UI &amp; Experience:</b>
+        \n    • Re-enabled smooth resizing animations in the playback queue.
+        \n    • Improved queue list layout to ensure it utilizes all available screen space.
+        \n    • Refined artwork styling in the Recents section with a new unified decorator system.
+        \n✓ <b>Core Dependencies:</b>
+        \n    • Upgraded <b>Media3</b> to 1.11.0 and <b>Compose BOM</b> to 2026.08.00.
+        \n    • Migrated and updated internal <b>Toolkit</b> to v3.8.2-dev under a new organizational namespace.
+        \n    • Updated <b>Google Fonts</b>, <b>Constraint Layout</b>, and <b>Crashlytics</b>.
+        \n✓ <b>Maintenance:</b>
+        \n    • Reverted <b>Haze</b> to 1.6.10 and <b>Play App Review</b> to 2.0.1 for better stability.
+        \n    • Incremented build version to 38.
+    </font>
+    </string>
+
+    <!--1.6.5-->
+    <string name="changelog_1_6_5" translatable="false">
+    <b>What’s New <font color='green'>(v1.6.5)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Permissions Update:</b>
+        \n    • Added <b>INTERNET</b> permission for network-related features.
+        \n    • Removed <b>RECEIVE_BOOT_COMPLETED</b> to optimize startup behavior.
+        \n    • Disabled <b>AD_ID</b> permission to enhance user privacy.
+        \n✓ <b>Build Infrastructure:</b>
+        \n    • Upgraded Android Gradle Plugin (AGP) from <b>9.3.0</b> to <b>9.3.1</b>.
+        \n✓ <b>Version Bump:</b>
+        \n    • Incremented internal build version to 32.
+    </font>
+    </string>
+
+    <!--1.6.3-beta-->
+    <string name="changelog_1_6_3_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.6.3)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Community Edition:</b> Introduced a new build flavor tailored for open-source environments, replacing Play Store links with GitHub "Stars" and removing proprietary billing components.
+        \n✓ <b>Abstracted Market Interactions:</b> Implemented a new App Market Manager to handle updates and reviews across different platforms (Play Store vs. GitHub).
+        \n✓ <b>Multi-Flavor Billing Support:</b> Refactored the billing system into "Actual" (Google Play) and "Stub" (Premium/Gold) implementations to support restricted regions and special editions.
+        \n✓ <b>Analytics Abstraction:</b> Telemetry is now flavor-aware; standard builds use Firebase/Crashlytics, while Community and Gold versions use a privacy-focused no-op implementation.
+        \n✓ <b>Security &amp; Stability:</b>
+        \n    • Added RSA signature verification for in-app purchases.
+        \n    • Improved update flow error handling to prevent crashes in non-Google Play environments.
+        \n✓ <b>Under the Hood:</b>
+        \n    • Upgraded build infrastructure: <b>Gradle 9.5.0</b>, <b>AGP 9.3.0</b>, and <b>Kotlin 2.4.10</b>.
+        \n    • Updated project metadata and branding to "SGSS Video Player".
+    </font>
+    </string>
+
+    <!--1.6.2-beta-->
+    <string name="changelog_1_6_2_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.6.2-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Multi-Flavor Support:</b> Introduced specialized editions: Standard, Community, Plus, and Gold.
+        \n✓ <b>Video Scaling Persistence:</b> Fixed an issue where video scale settings were lost when switching between video and audio content.
+        \n✓ <b>UI Refinements:</b> Improved Labs Mode visual alignment and refined storage permission dialogs with justified text for better readability.
+        \n✓ <b>Under the Hood:</b>
+        \n    • Migrated to a centralized `AppConfig` system for better metadata handling.
+        \n    • Expanded Firebase support for Full and Pro variants.
+        \n    • Upgraded to <b>Android 37</b> (compileSdk).
+    </font>
+    </string>
+
+    <!--1.6.1-beta-->
+    <string name="changelog_1_6_1_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.6.1-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Enhanced Promotions:</b> Introduced a smarter rotation system for promotional messages and tips.
+        \n✓ <b>IAP Integration:</b> New dynamic prompts for In-App Purchases, featuring high-priority products with clear calls-to-action.
+        \n✓ <b>Frequency Adjustment:</b> Increased the frequency of helpful prompts and "What\'s New" notifications for a better discovery experience.
+        \n✓ <b>Modernized Foundation:</b>
+        \n    • Upgraded target SDK to <b>Android 37</b>.
+        \n    • Updated core dependencies including Kotlin 2.4.0 and AGP 9.2.1.
+        \n    • Refreshed Media3 (1.10.1), Coil (3.5.0), and Play Billing (9.0.0).
+        \n✓ <b>UX Improvements:</b>
+        \n    • Isolated "What\'s New" logic to trigger independently with a smoother delay.
+        \n    • Standardized snackbar durations and added specific iconography for purchase prompts.
+    </font>
+    </string>
+
+    <!--1.6.0-beta-->
+    <string name="changelog_1_6_0_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.6.0-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Background Playback Policies:</b> Introduced a new system to control media behavior when the app is hidden. Choose between "None" (pause), "Audio Only" (stops video but keeps audio), or "All" (keep playing).
+        \n✓ <b>App Visibility Tracking:</b> The playback service now accurately tracks when the app is in the foreground or background to enforce playback rules.
+        \n✓ <b>Settings Update:</b> Added a "Background Play Mode" selector in the settings screen.
+        \n✓ <b>Smart Enforcement:</b> Automatically pauses video playback when entering the background if the current policy doesn\'t allow it.
+        \n✓ <b>New Icon:</b> Added a new "Exit to App" icon for the background playback setting.
+        \n✓ <b>Under the Hood:</b>
+        \n    • Renamed the internal `relay` system to `remote` for better architectural clarity.
+        \n    • Improved MIME type detection to distinguish between audio and video content more reliably.
+        \n    • Updated key dependencies (nav3, androidx-koin) and bumped version to 1.6.0.
+    </font>
+    </string>
+
+    <!--1.5.10-beta-->
+    <string name="changelog_1_5_10_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.5.10-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ Enhanced subtitle rendering with native Media3 support for richer, more accurate captions
+        \n✓ Upgraded playback engine (Media3 v1.10.0) for improved stability and performance
+        \n✓ Cleaner UI integration with new SubtitleView in Compose
+        \n✓ Dependency updates and minor fixes for smoother playback experience
+    </font>
+    </string>
+
+
+    <!--1.5.8-beta-->
+    <string name="changelog_158_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.5.8-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Labs Mode:</b> A new experimental features hub. First experiment: Long-Press to Seek on the Now Playing screen.
+        \n✓ <b>Playback UX:</b> Clicking a video now jumps directly to Now Playing after starting playback.
+        \n✓ <b>Icon System Refactor:</b> Replaced `material-icons-extended` with local XML vector drawables for better performance and simpler icon management.
+        \n✓ <b>Build &amp; Dependency Updates:</b>
+        \n    • Upgraded Gradle (9.1.0 → 9.3.1) and refreshed key dependencies (AGP, Kotlin, Media3, Compose BOM, Navigation, etc.).
+    </font>
+</string>
+
+
+    <!--1.5.6-beta-->
+    <string name="changelog_156_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.5.6-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ <b>Icon System Refactor:</b> Replaced the `material-icons-extended` library with local XML vector drawables, improving performance by avoiding reflection and streamlining icon management.
+        \n✓ <b>Build &amp; Dependency Cleanup:</b>
+        \n    • Removed the unused `telemetry` feature module.
+        \n    • Refactored and organized the version catalog (`libs.versions.toml`) for better clarity and maintenance.
+        \n✓ <b>Code Modernization:</b>
+        \n    • Implemented a type-safe `Res` object for resource access (e.g., `Res.string.delete`), enhancing code readability and safety.
+        \n    • Centralized and renamed theme-related enums (`NightMode`, `AccentColorPolicy`) for better organization.
+    </font></string>
+
+
+    <!--1.5.5-beta-->
+    <string name="changelog_155_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.5.5-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ Modernized UI handling:
+        \n   • Adopted WindowCompat.enableEdgeToEdge(window) for improved system bar &amp; cutout support.
+        \n✓ Deprecated API cleanup:
+        \n   • Replaced setDecorFitsSystemWindows(window, false) with enableEdgeToEdge(window).
+    </font></string>
+
+
+    <!--1.5.4-beta-->
+    <string name="changelog_154_beta" translatable="false">
+    <b>What’s New <font color='purple'>(v1.5.4-beta)\n</font></b>
+    <font color='grey'>
+        \n✓ Updated dependencies for improved stability:
+        \n   • media3 → 1.9.0
+        \n   • androidx-activity-compose → 1.12.2
+        \n   • google-billing-ktx → 8.3.0
+        \n✓ Enabled Compose compiler stability configuration.
+        \n✓ Refined two-pane layout logic:
+        \n   • Aspect ratio-based triggers for better tablet portrait handling.
+        \n   • Horizontal split ratio set to 0.55f.
+        \n   • Added 10dp spacing between panes.
+        \n✓ Library view now adapts to aspect ratio for consistent single-pane in portrait.
+        \n✓ Acrylic effect fine-tuned with adjusted luminance and alpha for subtle theme improvements.
+    </font></string>
+
+
+    <!--1.5.3-beta-->
+    <string name="changelog_153_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.5.3-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ Refreshed icons across app, splash, and TV for a cleaner look.
+            \n✓ Added intermediate progress indicator to improve feedback during delayed startup.
+        </font>
+    </string>
+
+    <!--1.5.2-beta-->
+    <string name="changelog_152_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.5.2-beta)\n</font></b>
+        <font color='grey'>
+        \n✓ Resolved issue causing incomplete splash animation.
+        \n✓ Added monochromatic icon for themed app icon support.
+        \n✓ Introduced TV channel and banner icons.
+        \n✓ Implemented a robust Analytics module in core (migrated from telemetry).
+        </font>
+    </string>
+
+    <!--1.5.1-beta-->
+    <string name="changelog_151_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.5.1-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ Splash animation delay increased to 1000ms for smoother transitions.
+            \n✓ Fixed issue where sharedBounds background was not cleared in Console when disabled.
+            \n✓ Introduced a concrete Analytics implementation in the core module (moved from telemetry).
+        </font>
+    </string>
+
+    <!--1.5.0-beta-->
+    <string name="changelog_150_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.5.0-beta)\n</font></b>
+       <font color='grey'>
+        \n✓ Improved immersive experience by removing background from system navigation.
+        \n✓ Added a toggle to wait for the splash animation to finish before continuing into the app.
+        \n✓ Added a toggle to enable shared element transitions between the in-app widget and the Now Playing screen.
+        \n✓ <b>Gestures:</b>
+             - Added background styling around gesture visual feedback.
+             - Implemented safe area checks to prevent gestures outside a 30dp boundary.
+             - Fixed issue where double-tap seek incorrectly registered a value of 2 on the first multi-tap instead of 1.
+             - Fixed brightness control to start from at least 10% when automatic mode is enabled.
+             - Added logic to intercept hardware Enter keys (useful for TVs and similar devices).
+             - Fixed issue causing repeated toast messages when holding click for long press.
+             - Fixed issue where the in-app widget appeared when tapping “Show Equalizer” in Console.
+        \n✓ <b>TimeBar:</b> Fixed issue with enable/disable logic not working correctly.
+    </font>
+    </string>
+
+    <!--1.4.1-beta-->
+    <string name="changelog_141_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.4.1-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Animated Splash Screen:</b> Introducing a new animated splash screen for Android 12+ for a more dynamic startup experience.
+            \n✓ <b>Smarter Video Playback:</b>
+            \n    - The screen now stays on only when video is playing and turns off when paused to save battery.
+            \n    - Subtitle display logic has been improved to prevent cues from disappearing abruptly.
+            \n    - The layout of the seek bar in a locked video player has been refined for better alignment.
+            \n✓ <b>UI &amp; Icon Updates:</b>
+            \n    - Updated several icons, including a new horizontal "more" icon in the player console.
+            \n    - The seek bar is now disabled when the player is idle.
+            \n    - Reduced the default font size for subtitles for better visual balance.
+            \n✓ <b>Code Refinements:</b>
+            \n    - Restructured player gesture handling for improved readability and maintainability.
+            \n    - Introduced new UI components like `FloatRange` and `LottieAnimatedIcon` to streamline the codebase.
+        </font>
+    </string>
+
+    <!--1.4.0-beta-->
+    <string name="changelog_140_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.4.0-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Advanced Gesture Controls:</b> The player now features a completely rewritten gesture system for a more intuitive experience.
+            \n    - <b>Multi-Tap to Seek:</b> Quickly tap multiple times on the sides of the screen to seek forward or backward.
+            \n    - <b>Long-Press for Speed:</b> Press and hold anywhere on the screen to temporarily double the playback speed.
+            \n    - <b>Precise Drag Controls:</b> Drag vertically on the left/right side of the screen to adjust brightness/volume, or drag horizontally to scrub through the timeline.
+            \n✓ <b>Enhanced Player UI:</b>
+            \n    - Redesigned console with new background and play button styles for better customization.
+            \n    - Improved visibility logic ensures controls hide and show more smoothly, especially in locked mode.
+            \n✓ <b>Smarter Playback Restoration:</b>
+            \n    - The player now correctly restores its last playback position and shuffle order on startup.
+            \n    - Fixed an issue where content duration was lost after an app restart, preventing an infinite progress bar.
+            \n✓ <b>Performance &amp; Code Quality:</b>
+            \n    - Major refactoring of the player console and gesture handling for improved maintainability and clarity.
+            \n    - Enabled the optimized R8 resource shrinker to reduce app size.
+        </font>
+    </string>
+
+    <!--1.3.2-beta-->
+    <string name="changelog_132_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.3.2-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Performance Boost:</b> Enhanced Jetpack Compose performance and stability by enabling strong skipping and marking key UI components as stable. This helps reduce unnecessary UI updates and provides a smoother experience.
+            \n✓ <b>UI Layout Refinements:</b> Adjusted layout breakpoints for better display on various screen sizes.
+        </font>
+    </string>
+
+    <!--1.3.1-beta-->
+    <string name="changelog_131_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.3.1-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Video Thumbnail Support:</b> The player now displays thumbnails for video files, making it easier to identify your media at a glance.
+            \n✓ <b>Enhanced Media Notifications:</b> Album art and video thumbnails now load more efficiently in Media3 notifications, thanks to integration with the Coil image loading library.
+            \n✓ <b>UI Refinements:</b> The player console has been updated with a subtler gradient and simplified layout constraints for a cleaner look.
+            \n✓ <b>New Icon:</b> Added a new stop icon for future use.
+        </font>
+    </string>
+
+    <!--1.2.4-beta-->
+    <string name="changelog_124_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.2.4-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Evenly Spaced Layouts:</b> Introduced a new `spacing` parameter to horizontal chains, simplifying the creation of evenly spaced UI elements. This has been applied to the options row in the player console.
+            \n✓ <b>Dependency Updates:</b>
+            \n    - Updated Jetpack Compose to `1.10.0-rc01`.
+        </font>
+    </string>
+
+    <!--1.2.3-beta-->
+    <string name="changelog_123_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.2.3-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Finer Playback Speed Control:</b>
+            \n    - The playback speed range has been expanded to <b>0.25x – 8.0x</b> (previously 3.0x).
+            \n    - Enjoy more precise adjustments with a smaller step interval of <b>0.05x</b>.
+            \n✓ <b>Improved Widget Configuration:</b>
+            \n    - The layout of the bottom bar has been rearranged for better usability.
+            \n    - Added a fallback text of "N/A" for purchase buttons when the price isn\'t available.
+            \n✓ <b>Internal Refactoring:</b> Replaced a custom UI scaling modifier with the standard Jetpack Compose implementation, simplifying the codebase and improving performance.
+          </font>
+    </string>
+
+
+    <!--1.2.2-beta-->
+    <string name="changelog_122_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.2.2-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Streamlined Widget Configuration:</b> The widget setup screen has been simplified. We\'ve replaced the horizontal swipe gesture with easy-to-use left/right arrow buttons for a more straightforward navigation experience.
+            \n✓ <b>Performance &amp; UI Polish:</b>
+            \n    - Optimized the scaling modifier used across the app, leading to better performance and smoother animations.
+            \n    - Standardized the layout, padding, and icon sizes across all home screen widgets for a more consistent and polished look.
+            \n    - Updated the app name for "SGSS Video Player" in a few places for brand consistency.
+        </font>
+    </string>
+
+    <string name="changelog_121_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.2.1-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>All-New TimeBar:</b> The progress bar has been completely redesigned from the ground up for a smoother, more interactive experience.
+            \n    - <b>Enhanced Animations:</b> Enjoy slick animations when you interact with the time bar.
+            \n    - <b>Buffering Indicator:</b> A new loading animation shows you exactly when the media is buffering.
+            \n    - <b>Keyboard Accessible:</b> Fully navigable with keyboard controls for seeking.
+            \n✓ <b>Faster Playback Startup:</b> Media now prepares for playback as soon as you open the player, reducing the delay before you can press play.
+            \n✓ <b>Cleaner "Recently Played" List:</b> The "Recently Played" section no longer shows duplicate tracks.
+            \n✓ <b>UI &amp; Bug Fixes:</b> Made several layout adjustments in the player for better organization and fixed minor bugs.
+        </font>
+    </string>
+
+    <!--1.1.0-beta-->
+    <string name="changelog_110_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.1.0-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Subtitle Support:</b> You can now watch videos with subtitles! Select a subtitle track from the new unified track selection menu.
+            \n✓ <b>Unified Track Selection:</b> The audio, video, and subtitle track selection dialogs have been merged into one. Easily switch between track types and make your selection in a single, streamlined interface.
+            \n✓ <b>Faster Remote Media Loading:</b> Adding media from URLs (HTTP/HTTPS) is now significantly faster. We now fetch metadata without downloading the entire file first, reducing delays.
+            \n✓ <b>UI Refinements:</b>
+            \n    - Adjusted the range for the "Grid Item Size" slider for better control.
+            \n    - The track selection list no longer shows duplicate track names.
+        </font>
+    </string>
+
+    <!--1.0.4-beta-->
+    <string name="changelog_104_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.0.4-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ Fixed a crash caused by duplicate keys in the library\'s recents section.
+        </font>
+    </string>
+
+    <!--1.0.3-beta-->
+    <string name="changelog_103_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.0.3-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>Enhanced Error Handling:</b> Added detailed snackbar notifications for failed dynamic feature installations, including an option to view specific error codes.
+            \n✓ <b>In-App Purchase Fix:</b> Corrected the identifier for the "Remove Ads" in-app purchase to ensure it functions as intended.
+            \n✓ <b>UI Refinements:</b>
+            \n    - Adjusted the BottomAppBar\'s padding to prevent it from overlapping with system navigation gestures.
+        </font>
+    </string>
+
+    <!--1.0.2-beta-->
+    <string name="changelog_102_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.0.2-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b>New Look &amp; Feel:</b> Refreshed the app with new launcher icons and a redesigned splash screen for a modern identity.
+            \n
+            \n✓ <b>Player Enhancements:</b>
+            \n    - Fixed the double-tap to seek gesture to correctly skip 10 seconds per tap.
+            \n    - Easily show system bars in fullscreen by swiping from the screen edge.
+            \n    - Improved the control layout in the landscape player for a cleaner look.
+            \n    - The privacy policy link in settings now works correctly.
+        </font>
+    </string>
+
+    <!--1.0.0-beta-->
+    <string name="changelog_101_beta" translatable="false">
+        <b>What’s New <font color='purple'>(v1.0.1-beta)\n</font></b>
+        <font color='grey'>
+            \n✓ <b><u>Rebranded to "SGSS Video Player"</u></b>
+            \n    - This includes a new application ID, updated package names, and a fresh user-facing name.
+            \n✓ <b><u>Minimum SDK Increased:</u></b>
+            \n    - The minimum required Android version has been raised from Android 6.0 (API 23) to Android 9.0 (API 28) to leverage modern Android features and ensure a more stable experience.
+            \n✓ <b><u>Dependency Updates:</u></b>
+            \n    - Updated essential libraries like Kotlin and Compose to their latest versions for improved performance and stability.
+        </font>
+    </string>
+
+    <!--v1.0.0-test01-->
+    <string name="changelog_400_test01" translatable="false">
+        <b>What’s New <font color='purple'>(v1.0.0-beta01)\n</font></b>
+        <font color='grey'>
+            \n✓ <b><u>Six New Player Widget Styles:</u></b>
+            \n    - <b>Tiramisu:</b> Inspired by the Android 13 media notification, with a full-width album art background and centered controls.
+            \n    - <b>GradientGroves:</b> Features a vibrant gradient and a unique "double vision" artwork effect.
+            \n    - <b>RedVioletCake:</b> Based on the Android 11 media notification, with large artwork on the right and controls on the left.
+            \n    - <b>DiskDynamo:</b> Showcases a rotating CD-style album art that animates while playing.
+            \n    - <b>MistyDream:</b> A glassmorphism-style widget with a blurred background and a large, stylized chronometer.
+            \n    - <b>SkewedDynamic:</b> A dynamic design with slanted shapes for both the widget body and album art.
+            \n
+            \n✓ <b><u>Refined Gesture Control:</u></b>
+            \n    - The delay for the double-tap to seek gesture has been significantly reduced from 1000ms to 200ms, making it feel much more responsive.
+        </font>
+    </string>
+</resources>

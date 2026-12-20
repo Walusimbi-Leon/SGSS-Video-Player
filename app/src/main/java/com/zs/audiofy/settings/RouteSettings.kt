@@ -1,0 +1,241 @@
+/*
+ *  Copyright 2026 SGSS Video Player Contributors
+ *
+ *  Maintained by Walusimbi Leon (SGSS) on $today.date.
+ *
+ *  Licensed under the Apache License, Version 2.0 (the "License");
+ *  you may not use this file except in compliance with the License.
+ *  You may obtain a copy of the License at
+ *
+ *   https://www.apache.org/licenses/LICENSE-2.0
+ *
+ *  Unless required by applicable law or agreed to in writing, software
+ *  distributed under the License is distributed on an "AS IS" BASIS,
+ *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ *   See the License for the specific language governing permissions and
+ *   limitations under the License.
+ */
+
+package com.zs.audiofy.settings
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.systemBars
+import androidx.compose.foundation.layout.union
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.zs.audiofy.common.Res
+import com.zs.audiofy.common.Route
+import com.zs.audiofy.common.compose.FloatingLargeTopAppBar
+import com.zs.audiofy.common.compose.LocalSystemFacade
+import com.zs.audiofy.common.compose.background
+import com.zs.audiofy.common.compose.fadingEdge2
+import com.zs.audiofy.common.compose.rememberAcrylicSurface
+import com.zs.audiofy.common.compose.source
+import com.zs.audiofy.common.vectorResource
+import androidx.compose.foundation.layout.plus
+import com.zs.compose.foundation.textResource
+import com.zs.compose.theme.AppTheme
+import com.zs.compose.theme.FloatingActionButton
+import com.zs.compose.theme.Icon
+import com.zs.compose.theme.IconButton
+import com.zs.compose.theme.LocalWindowSize
+import com.zs.compose.theme.adaptive.HorizontalTwoPaneStrategy
+import com.zs.compose.theme.adaptive.SinglePaneStrategy
+import com.zs.compose.theme.adaptive.TwoPane
+import com.zs.compose.theme.adaptive.content
+import com.zs.compose.theme.appbar.AppBarDefaults
+import com.zs.compose.theme.minimumInteractiveComponentSize
+import com.zs.compose.theme.text.Header
+import com.zs.compose.theme.text.Text
+import com.zs.core.BuildConfig
+import androidx.compose.foundation.layout.PaddingValues as Padding
+import androidx.compose.foundation.layout.WindowInsetsSides as WIS
+
+
+object RouteSettings : Route {
+
+    const val CONTENT_TYPE_HEADER = "header"
+    val HeaderPadding = Padding(vertical = Res.space.normal, horizontal = Res.space.small)
+
+    // The max width of the secondary pane
+    private val sPaneMaxWidth = 320.dp
+
+    @Composable
+    operator fun invoke(viewState: SettingsViewState) {
+        // Retrieve the current window size
+        val (width, height) = LocalWindowSize.current
+        // Determine the two-pane strategy based on window width range
+        // when in mobile portrait; we don't show second pane;
+        val strategy = when {
+            width < height -> SinglePaneStrategy
+            else -> HorizontalTwoPaneStrategy(0.55f) // Use horizontal layout with 55% split for large screens
+        }
+        // obtain the padding of BottomNavBar/NavRail
+        val inAppNavBarInsets = WindowInsets.content
+        val surface = rememberAcrylicSurface()
+        val topAppBarScrollBehavior = AppBarDefaults.exitUntilCollapsedScrollBehavior()
+        val colors = AppTheme.colors
+
+        //
+        BackHandler(enabled = viewState.save) {
+            viewState.discard()
+        }
+
+        // Place the content
+        TwoPane(
+            strategy = strategy,
+            spacing = 10.dp,
+            topBar = {
+                FloatingLargeTopAppBar(
+                    title = {
+                        Text(
+                            textResource(Res.string.scr_settings_title),
+                            maxLines = 2,
+                            fontWeight = FontWeight.Light,
+                            lineHeight = 24.sp,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    },
+                    scrollBehavior = topAppBarScrollBehavior,
+                    background = colors.background(surface),
+                    insets = WindowInsets.systemBars.only(WIS.Top),
+                    navigationIcon = {
+                        Icon(
+                            vectorResource(Res.drawable.ic_settings_outline),
+                            null,
+                            modifier = Modifier.minimumInteractiveComponentSize()
+                        )
+                    },
+                    actions = {
+                        // Join our telegram channel
+                        val facade = LocalSystemFacade.current
+                        IconButton(
+                            icon = vectorResource(Res.drawable.ic_sms_outline),
+                            contentDescription = null,
+                            onClick = { facade.launch(Res.app.intent_telegram) },
+                        )
+                        // Report Bugs on Github.
+                        IconButton(
+                            icon = vectorResource(Res.drawable.ic_bug_report_outline),
+                            contentDescription = null,
+                            onClick = { facade.launch(Res.app.intent_github_issues) },
+                        )
+                    }
+                )
+            },
+            secondary = {
+                // this will not be called when in single pane mode
+                // this is just for decoration
+                if (strategy is SinglePaneStrategy) return@TwoPane
+                Column(
+                    modifier = Modifier
+                        .verticalScroll(rememberScrollState())
+                        .padding(top = Res.space.small)
+                        // .widthIn(max = sPaneMaxWidth)
+                        .windowInsetsPadding(
+                            WindowInsets.systemBars.union(inAppNavBarInsets).only(
+                                WIS.Vertical + WIS.End
+                            )
+                        ),
+                    content = {
+                        Header(
+                            stringResource(Res.string.about_us),
+                            color = AppTheme.colors.accent,
+                            drawDivider = true,
+                            style = AppTheme.typography.title3,
+                            contentPadding = HeaderPadding
+                        )
+                        AboutUs()
+                    }
+                )
+            },
+            floatingActionButton = {
+                if (!viewState.save)
+                    return@TwoPane
+                val facade = LocalSystemFacade.current
+                FloatingActionButton(
+                    onClick = { viewState.commit(facade) },
+                    modifier = Modifier.windowInsetsPadding(inAppNavBarInsets.union(WindowInsets.navigationBars)),
+                    content = {
+                        Icon(vectorResource(Res.drawable.ic_save), contentDescription = null)
+                    }
+                )
+            },
+            primary = {
+                val state = rememberLazyListState()
+                LazyColumn(
+                    state = state,
+                    // In immersive mode, add horizontal padding to prevent settings from touching the screen edges.
+                    // Immersive layouts typically have a bottom app bar, so extra padding improves aesthetics.
+                    // Non-immersive layouts only need vertical padding.
+                    contentPadding = Padding(horizontal = Res.space.large, Res.space.normal) +
+                            (WindowInsets.content.union(WindowInsets.systemBars)
+                                .union(inAppNavBarInsets).only(
+                                    WIS.Vertical
+                                )).asPaddingValues(),
+                    modifier = Modifier
+                        .source(surface)
+                        .nestedScroll(topAppBarScrollBehavior.nestedScrollConnection)
+                        .fadingEdge2(length = 56.dp),
+                    content = {
+                        //Sponsor
+                        item(contentType = "sponsor") { Sponsor() }
+
+                        // upgrades
+                        if (BuildConfig.FLAVOR != BuildConfig.FLAVOR_COMMUNITY && BuildConfig.FLAVOR != BuildConfig.FLAVOR_GOLD) {
+                            item(contentType = CONTENT_TYPE_HEADER) {
+                                Header(
+                                    stringResource(Res.string.upgrades),
+                                    color = AppTheme.colors.accent,
+                                    drawDivider = true,
+                                    style = AppTheme.typography.title3,
+                                    contentPadding = HeaderPadding
+                                )
+                            }
+                            item { Upgrades(modifier = Modifier.padding(vertical = Res.space.medium)) }
+                        }
+
+                        // widgets
+                        if (BuildConfig.FLAVOR != BuildConfig.FLAVOR_COMMUNITY)
+                            item { Widgets() }
+
+                        // App Preferences and Flags
+                        preferences(viewState)
+                        // AboutUs
+                        // Load AboutUs here if this is mobile port
+                        if (strategy !is SinglePaneStrategy)
+                            return@LazyColumn
+                        item(contentType = CONTENT_TYPE_HEADER) {
+                            Header(
+                                stringResource(Res.string.about_us),
+                                color = AppTheme.colors.accent,
+                                drawDivider = true,
+                                style = AppTheme.typography.title3,
+                                contentPadding = HeaderPadding
+                            )
+                        }
+
+                        item(contentType = "about_us") { Column { AboutUs() } }
+                    }
+                )
+            }
+        )
+    }
+}

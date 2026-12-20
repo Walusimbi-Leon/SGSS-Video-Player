@@ -1,0 +1,10 @@
+SGSS Video Player is a lightweight offline video and music player built with Kotlin, Jetpack Compose, and Media3.
+
+Contact & Support:
+- Email: walusimbileon2@gmail.com
+- Donate to SGSS: https://donate-to-sgss.pages.dev/
+- Amazon Author Page: https://www.amazon.com/author/walusimbileon
+- GitHub: https://www.github.com/Walusimbi-Leon
+- LinkedIn: https://www.linkedin.com/in/walusimbileon
+- SGSS on LinkedIn: https://www.linkedin.com/company/sgss-org
+- Join the community on Discord: https://discord.gg/sRdgEJmDwp

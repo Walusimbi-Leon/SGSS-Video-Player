@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <color name="ic_launcher_background">#8E24AA</color>
+    <color name="ic_channel_background">#0E0E0F</color>
+    <color name="ic_banner_background">#0E0E0F</color>
+
+
+    <style name="Theme.SgssVideoPlayer" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="isLightTheme">true</item>
+        <item name="android:windowLightNavigationBar" tools:ignore="NewApi">false</item>
+        <item name="android:windowLightStatusBar" tools:ignore="NewApi">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.Splash" parent="Theme.SplashScreen">
+        <item name="postSplashScreenTheme">@style/Theme.SgssVideoPlayer</item>
+        <item name="windowSplashScreenBackground">#FF0E0E0F</item>
+        <item name="isLightTheme">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowSplashScreenAnimationDuration" tools:targetApi="31">1000</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_sgss_logo</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
