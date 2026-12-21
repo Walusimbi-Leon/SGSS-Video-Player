@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SGSS Video Player</string>
+    <string name="search_videos">Search videos…</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_folders">Folders</string>
+    <string name="tab_drives">Drives</string>
+    <string name="add_drive">Add USB / SD Drive</string>
+    <string name="open_file">Open File</string>
+    <string name="sort">Sort</string>
+    <string name="about">About</string>
+    <string name="grant_permission">Allow Video Access</string>
+    <string name="permission_desc">SGSS Video Player works 100% offline. Allow access to local video files to browse and play them.</string>
+    <string name="no_videos_found">No offline videos found here.</string>
+    <string name="no_drives_found">No drives detected. Tap “Add USB / SD Drive” to mount external storage.</string>
+    <string name="audio_track">Audio Track</string>
+    <string name="subtitles">Subtitles</string>
+    <string name="load_subtitle_file">Load subtitle file…</string>
+    <string name="playback_speed">Speed</string>
+    <string name="disable">Off</string>
+    <string name="donate_to_sgss">Donate to SGSS</string>
+    <string name="about_tagline">Lightweight offline video player • Zero internet permission</string>
+    <string name="license_notice">Open Source License</string>
+    <string name="playback_error">Could not play this video file.</string>
+</resources>
